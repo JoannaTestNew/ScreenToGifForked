@@ -45,7 +45,7 @@ namespace ScreenToGif.Domain.ViewModels
         /// </summary>
         /// <param name="propertyName">
         /// Name of the property used to notify listeners.  This
-        /// value is optional and can be provided automatically when invoked from compilers
+        /// value is optional and can be provided automatically when invoked from compilerssdfsdf
         /// that support <see cref="CallerMemberNameAttribute" />.
         /// </param>
         protected void OnPropertyChanged([CallerMemberName] string propertyName = null)
